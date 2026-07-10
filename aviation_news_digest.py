@@ -75,6 +75,9 @@ SOURCES = {
             "aviation", "airline", "airport", "aircraft", "airliner", "flight",
             "dgca", "air india", "indigo", "spicejet", "vistara", "akasa",
             "civil aviation", "pilot", "cockpit", "runway", "aerospace",
+            "mro", "aviation leasing", "aircraft leasing", "aviation financing",
+            "evtol", "seaplane", "drone", "air cargo", "aviation turbine fuel",
+            "udan", "hmcab", "kinjarapu",
         ],
     },
     "Global Aviation": {
@@ -88,6 +91,8 @@ SOURCES = {
             "aviation", "airline", "airport", "aircraft", "airliner", "flight",
             "boeing", "airbus", "icao", "iata", "faa", "easa", "pilot",
             "cockpit", "runway", "aerospace", "jet",
+            "mro", "aviation leasing", "aircraft leasing", "aviation financing",
+            "evtol", "seaplane", "drone", "air cargo", "aviation turbine fuel",
         ],
     },
 }
